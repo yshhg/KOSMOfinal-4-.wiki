@@ -72,6 +72,7 @@ Welcome to the KOSMOfinal-4- wiki!
 
 
 ## -lib-
+*Git 연동 방법,Pull,push 방법 단체 채팅방에 배부.*
 
 7.Eclipes에서 github 와 연동 을 한뒤  git hub통해 project 를 import 하고 Hoppies 프로젝트를 우클릭 [Build Path] 를 선택  Libraries Tab 을 선택한 후
 
