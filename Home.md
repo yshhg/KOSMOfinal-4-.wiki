@@ -2,10 +2,12 @@ Welcome to the KOSMOfinal-4- wiki!
 
 이클립스 세팅 목록
 
--JDK-1. [Windows]-[Preferences]-[java]-[installed JREs] 에서 jdk1.8.0_291 (default) 가 install 되어있는지 확인
+-JDK-
+1. [Windows]-[Preferences]-[java]-[installed JREs] 에서 jdk1.8.0_291 (default) 가 install 되어있는지 확인
 
 
 -Server-
+
 2.[Windows]-[Preferences]-[Server]-[Runtime Environments] 에서 [Add] 클릭후 Apache Tomcat v8.5 선택후 [Next] 톰캣이 설치된 경로를 선택해 준후 Finish
 글 작성자의 경로 C:\Program Files\Apache Software Foundation\Tomcat 8.5 
 
