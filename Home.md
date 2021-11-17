@@ -83,8 +83,7 @@ Welcome to the KOSMOfinal-4- wiki!
                                                                                                  
 
 
-<br><br>
-오류 혹은 건의사항은 "양성휘" 에게 연락 바랍니다.
+
 
 
 
