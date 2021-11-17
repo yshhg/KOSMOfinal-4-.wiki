@@ -44,7 +44,9 @@ Welcome to the KOSMOfinal-4- wiki!
 4.[Windows]-[Preferences]-[General]-[Workspace] 에서 중하단 에 위치한 Text file encoding 을 other 선택후 UTF-8로 변경
 
 5.[Windows]-[Preferences]-[Web] CSS File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
+
                                 HTML File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
+
                                 JSP File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
 
 
