@@ -1,6 +1,7 @@
 Welcome to the KOSMOfinal-4- wiki!
 
 이클립스 세팅 목록
+
 -JDK-
 1. [Windows]-[Preferences]-[java]-[installed JREs] 에서 jdk1.8.0_291 (default) 가 install 되어있는지 확인
 
