@@ -17,7 +17,7 @@ Welcome to the KOSMOfinal-4- wiki!
 
 
   Server를 생성한 뒤
-             Tomcat v8.5 Server at localhost-config 폴더에서 Context.xml 에 
+             Tomcat v8.5 Server at localhost-config 폴더에서 Context.xml 에 아래의 내용을 기입
 
               <WatchedResource>WEB-INF/web.xml</WatchedResource>
               <WatchedResource>${catalina.base}/conf/web.xml</WatchedResource>
@@ -32,7 +32,7 @@ Welcome to the KOSMOfinal-4- wiki!
 			        username="scott" 
 			        password="tiger" />
 
-  를 기입한다. (username 과 password 는 향후 DBA 의 의견에 따라 변경 될 수 있음)
+*username 과 password 는 향후 DBA 의 의견에 따라 변경 될 수 있음
   
 
 
@@ -71,9 +71,10 @@ Welcome to the KOSMOfinal-4- wiki!
 
 7.Eclipes에서 github 와 연동 을 한뒤  git hub통해 project 를 import 하고 Hoppies 프로젝트를 우클릭 [Build Path] 를 선택  Libraries Tab 을 선택한 후
 
-                                                                                                우측 [Add External JArs] 를 선택
-                                                                                                 \git\KOSMOfinal-4-\Hoppies\WebContent\WEB-INF\lib 
-                                                                                                 해당 경로에 있는 모든 lib를 추가해준다.
+
+우측 [Add External JArs] 를 선택 아래의 경로에 있는 모든 lib를 추가해준다.
+\git\KOSMOfinal-4-\Hoppies\WebContent\WEB-INF\lib 
+                                                                                                 
 
 
 
