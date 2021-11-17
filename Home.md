@@ -12,7 +12,9 @@ Welcome to the KOSMOfinal-4- wiki!
 
 2.[Windows]-[Preferences]-[Server]-[Runtime Environments] 에서 [Add] 클릭후 Apache Tomcat v8.5 선택후 [Next] 톰캣이 설치된 경로를 선택해 준후 Finish
 
+
 글 작성자의 경로 C:\Program Files\Apache Software Foundation\Tomcat 8.5 
+
 
   Server를 생성한 뒤
              Tomcat v8.5 Server at localhost-config 폴더에서 Context.xml 에 
@@ -40,9 +42,13 @@ Welcome to the KOSMOfinal-4- wiki!
 
 3.[Windows]-[Preferences]-[General]-[Content Types] java Class File 선택후 하단 Default encoding 의 input area에 utf-8 작성후 Update 클릭 
 
-                                           Text 선택후 하단 Default encoding 의 input area에 utf-8 작성후 Update 클릭 
+3-1Text 선택후 하단 Default encoding 의 input area에 utf-8 작성후 Update 클릭 
+
+
 
 4.[Windows]-[Preferences]-[General]-[Workspace] 에서 중하단 에 위치한 Text file encoding 을 other 선택후 UTF-8로 변경
+
+
 
 5.[Windows]-[Preferences]-[Web] CSS File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
 
