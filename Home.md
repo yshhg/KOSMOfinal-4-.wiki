@@ -74,7 +74,7 @@ Welcome to the KOSMOfinal-4- wiki!
 7.Eclipes에서 github 와 연동 을 한뒤  git hub통해 project 를 import 하고 Hoppies 프로젝트를 우클릭 [Build Path] 를 선택  Libraries Tab 을 선택한 후
 
 
-우측 [Add External JArs] 를 선택 아래의 경로에 있는 모든 lib를 추가해준다.
+우측 [Add External JArs] 를 선택, ↓아래의 경로에 있는 모든 lib를 추가해준다.↓
 
 \git\KOSMOfinal-4-\Hoppies\WebContent\WEB-INF\lib 
                                                                                                  
