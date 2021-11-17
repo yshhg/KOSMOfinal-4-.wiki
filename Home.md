@@ -45,9 +45,9 @@ Welcome to the KOSMOfinal-4- wiki!
 
 5.[Windows]-[Preferences]-[Web] CSS File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
 
-HTML File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
+5-1.HTML File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
 
-JSP File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
+5-2.JSP File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
 
 
 
