@@ -42,11 +42,13 @@ Welcome to the KOSMOfinal-4- wiki!
 
 3.[Windows]-[Preferences]-[General]-[Content Types] java Class File 선택후 하단 Default encoding 의 input area에 utf-8 작성후 Update 클릭 
 
-3-1Text 선택후 하단 Default encoding 의 input area에 utf-8 작성후 Update 클릭 
+3-1Text 선택후 하단 Default encoding 의 input area에 utf-8 작성후 Update 클릭 <br>
 
 
 
-4.[Windows]-[Preferences]-[General]-[Workspace] 에서 중하단 에 위치한 Text file encoding 을 other 선택후 UTF-8로 변경
+
+4.[Windows]-[Preferences]-[General]-[Workspace] 에서 중하단 에 위치한 Text file encoding 을 other 선택후 UTF-8로 변경<br>
+
 
 
 
