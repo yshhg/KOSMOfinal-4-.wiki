@@ -6,6 +6,8 @@ Welcome to the KOSMOfinal-4- wiki!
 1. [Windows]-[Preferences]-[java]-[installed JREs] 에서 jdk1.8.0_291 (default) 가 install 되어있는지 확인
 
 
+
+
 -Server-
 
 2.[Windows]-[Preferences]-[Server]-[Runtime Environments] 에서 [Add] 클릭후 Apache Tomcat v8.5 선택후 [Next] 톰캣이 설치된 경로를 선택해 준후 Finish
@@ -33,6 +35,8 @@ Welcome to the KOSMOfinal-4- wiki!
 
 
 -Encoding-
+
+
 3.[Windows]-[Preferences]-[General]-[Content Types] java Class File 선택후 하단 Default encoding 의 input area에 utf-8 작성후 Update 클릭 
 
                                            Text 선택후 하단 Default encoding 의 input area에 utf-8 작성후 Update 클릭 
@@ -43,11 +47,19 @@ Welcome to the KOSMOfinal-4- wiki!
                                 HTML File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
                                 JSP File 선택후 Encoding 을  ISO 10646/Unicode(UTF-8) 로 변경
 
+
+
+
 -STS-
+
+
 6.[HELP] - [Eclipse Marketplace] 에서 Find input area에 sts 를 검색  Spring Tools 3 (Standalone Edition) 3.9.14 RELEASE 를 Installed 한다.
 
 
+
+
 -lib-
+
 7.Eclipes에서 github 와 연동 을 한뒤  git hub통해 project 를 import 하고 Hoppies 프로젝트를 우클릭 [Build Path] 를 선택  Libraries Tab 을 선택한 후
 
                                                                                                 우측 [Add External JArs] 를 선택
